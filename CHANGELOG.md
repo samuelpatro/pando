@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.24.1](https://github.com/xseman/pando/compare/v0.24.0...v0.24.1) (2027-01-01)
+
+
+### Build System
+
+* **deps:** bump the actions group with 3 updates ([a3b9396](https://github.com/xseman/pando/commit/a3b9396ed07adbf6f23eaf1d64d0fdbc40bfcdcc))
+
 ## [0.24.0](https://github.com/xseman/pando/compare/v0.23.0...v0.24.0) (2027-01-01)
 
 
